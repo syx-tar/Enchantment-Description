@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "enchantment",
+	"version": "${version}",
+	"name": "Enchantment Desc",
+	"description": "Make your life easier with Enchantment Desc!",
+	"authors": [
+		"syxtar"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/user/syxtar"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/enchantment/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.syxtar.enchantment.Enchantment"
+		]
+	},
+	"mixins": [
+		"enchantment.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
